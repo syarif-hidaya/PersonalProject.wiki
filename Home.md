@@ -7,7 +7,7 @@ Minggu pertama :
 -	membuat low fidelity prototype
 
 Minggu kedua     : 
--	proses pemantapan/pematangan dari penentuan project dan low fidelity prototype agar dikemudian hari tidak terjadi peruahan project di tengah jalan
+-	proses pemantapan/pematangan dari penentuan project dan low fidelity prototype agar dikemudian hari tidak terjadi perubahan project di tengah jalan
 
 Minggu ketiga      :
 -	merancang halaman login
